@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://bestroyalreviews.github.io/what-men-secretly-want-review/sitemap.xml
